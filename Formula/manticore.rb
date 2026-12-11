@@ -1,8 +1,8 @@
 class Manticore < Formula
   desc "PHP-to-native AOT compiler: compiles PHP 8.5 to standalone binaries via LLVM"
   homepage "https://github.com/manticorephp/compiler"
-  url "https://github.com/manticorephp/compiler/releases/download/v0.18.0/manticore-0.18.0-macos-arm64.tar.gz"
-  sha256 "e28ddd135ce6ca5362a3b9513e97c5a208208c3db5e772cdf13536b10393961c"
+  url "https://github.com/manticorephp/compiler/releases/download/v0.19.1/manticore-0.19.1-macos-arm64.tar.gz"
+  sha256 "493a7cc4bd239cc895c7c37bbab211d53f4af2654671bca701e395eba85bc676"
   license "MIT"
 
   livecheck do
